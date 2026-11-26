@@ -1,3 +1,4 @@
+
 import os
 
 from dotenv import load_dotenv
@@ -34,7 +35,7 @@ class Settings:
     )
 
     CORS_ORIGINS = [
-        origin.strip()
+        origin.strip().rstrip("/")
         for origin in os.getenv(
             "CORS_ORIGINS",
             "http://localhost:5173,http://127.0.0.1:5173"
