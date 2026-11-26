@@ -12,7 +12,10 @@ VECTOR_NAMESPACE = UUID("b5e60dd5-50aa-4d25-a75f-2a48ed9d7057")
 
 class VectorStore:
     def __init__(self):
-        self.client = QdrantClient(url=settings.QDRANT_URL)
+        self.client = QdrantClient(
+            url=settings.QDRANT_URL,
+            api_key=settings.QDRANT_API_KEY or None,
+        )
         self.collection_name = settings.QDRANT_COLLECTION
 
     def collection_exists(self) -> bool:
