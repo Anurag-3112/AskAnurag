@@ -47,3 +47,10 @@ app.include_router(
     router,
     prefix="/api/v1"
 )
+
+@app.api_route("/", methods=["GET", "HEAD"])
+def root():
+    return {
+        "status": "healthy",
+        "service": "AskAnurag"
+    }
