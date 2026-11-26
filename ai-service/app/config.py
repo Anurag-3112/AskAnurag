@@ -47,6 +47,10 @@ class Settings:
         "http://localhost:6333"
     )
 
+    QDRANT_API_KEY = os.getenv(
+        "QDRANT_API_KEY"
+    )
+
     QDRANT_COLLECTION = os.getenv(
         "QDRANT_COLLECTION",
         "anurag_knowledge"
