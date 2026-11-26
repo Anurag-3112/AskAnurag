@@ -15,6 +15,7 @@ class VectorStore:
         self.client = QdrantClient(
             url=settings.QDRANT_URL,
             api_key=settings.QDRANT_API_KEY or None,
+            timeout=60,
         )
         self.collection_name = settings.QDRANT_COLLECTION
 
@@ -46,7 +47,7 @@ class VectorStore:
         identity = f"{source_identity}|{section}|{page}|{chunk_index}"
         return str(uuid5(VECTOR_NAMESPACE, identity))
 
-    def add_documents(self, chunks: list[dict], embeddings: list[list[float]]) -> None:
+    def add_documents(self, chunks: list[dict], embeddings: list[list[float]], batch_size: int = 100) -> None:
         if len(chunks) != len(embeddings):
             raise ValueError("Chunks and embeddings count mismatch.")
         if not chunks:
@@ -63,8 +64,12 @@ class VectorStore:
                 )
             )
 
-        self.client.upsert(collection_name=self.collection_name, points=points)
-        print(f"Uploaded {len(points)} vectors.")
+        for i in range(0, len(points), batch_size):
+            batch = points[i : i + batch_size]
+            self.client.upsert(collection_name=self.collection_name, points=batch)
+            print(f"Uploaded batch {i // batch_size + 1} ({len(batch)} vectors).")
+
+        print(f"Uploaded {len(points)} vectors total.")
 
     def search(self, query_vector: list[float], limit: int = 3):
         results = self.client.query_points(
