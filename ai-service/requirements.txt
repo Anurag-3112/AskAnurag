@@ -1,0 +1,10 @@
+google-genai
+qdrant-client
+pypdf
+python-dotenv
+fastembed
+fastapi
+uvicorn[standard]
+pydantic
+rank-bm25
+redis
