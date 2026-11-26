@@ -38,8 +38,7 @@ class Settings:
         origin.strip().rstrip("/")
         for origin in os.getenv(
             "CORS_ORIGINS",
-            "https://askanurag.vercel.app"
-            "http://localhost:5174,http://127.0.0.1:5174"
+            "https://askanurag.vercel.app,http://localhost:5174,http://127.0.0.1:5174"
         ).split(",")
         if origin.strip()
     ]
