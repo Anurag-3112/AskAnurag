@@ -1,0 +1,1052 @@
+[
+    {
+        "id": "readybuy_001",
+        "question": "Which project uses RabbitMQ?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "ReadyBuy",
+            "RabbitMQ"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_002",
+        "question": "Where have you used Redis?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "ReadyBuy",
+            "Redis"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_003",
+        "question": "Which project demonstrates message queues?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "ReadyBuy",
+            "RabbitMQ"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_004",
+        "question": "What caching technology did you use in your e-commerce project?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "ReadyBuy",
+            "Redis"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_005",
+        "question": "How did you use Redis in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Redis",
+            "caching"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_006",
+        "question": "What caching pattern is used in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "cache-aside",
+            "Redis"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_007",
+        "question": "How did you handle asynchronous processing in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "RabbitMQ",
+            "asynchronous"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_008",
+        "question": "What did you use for async messaging in your e-commerce application?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "RabbitMQ"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_009",
+        "question": "Explain the backend architecture of ReadyBuy.",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "controllers",
+            "services",
+            "repositories"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_010",
+        "question": "Does ReadyBuy use a layered backend architecture?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "layered",
+            "controllers",
+            "services",
+            "repositories"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_011",
+        "question": "What is the purpose of the repository layer in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "repository",
+            "database"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_012",
+        "question": "What responsibilities do services have in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "services",
+            "business logic"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_013",
+        "question": "What database does ReadyBuy use?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "MongoDB",
+            "Mongoose"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_014",
+        "question": "How do you interact with MongoDB in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "MongoDB",
+            "Mongoose"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_015",
+        "question": "How is authentication implemented in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "authentication",
+            "tokens"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_016",
+        "question": "How do you protect admin routes in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "authentication",
+            "role",
+            "authorization"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_017",
+        "question": "What is the difference between authentication and authorization in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "authentication",
+            "authorization"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_018",
+        "question": "Does ReadyBuy support refresh tokens?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "refresh tokens",
+            "access tokens"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_019",
+        "question": "Where are product images stored in ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Cloudinary"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_020",
+        "question": "How does ReadyBuy handle product image uploads?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Cloudinary",
+            "FormData"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_021",
+        "question": "How did you containerise ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Docker"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_022",
+        "question": "Which ReadyBuy services run as separate containers?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Docker",
+            "MongoDB",
+            "Redis",
+            "RabbitMQ"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_023",
+        "question": "What did Docker teach you about localhost and container networking?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Docker",
+            "networking",
+            "localhost"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_024",
+        "question": "How did you test the ReadyBuy backend?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Jest",
+            "Supertest"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_025",
+        "question": "What testing tools did you use for ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "Jest",
+            "Supertest"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_026",
+        "question": "What were some technical challenges you faced while building ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "ReadyBuy"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "readybuy_027",
+        "question": "What did you learn from building ReadyBuy?",
+        "expected_sources": [
+            "readybuy.md"
+        ],
+        "expected_keywords": [
+            "ReadyBuy"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_001",
+        "question": "Where do you study?",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "VIT",
+            "Bhopal"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_002",
+        "question": "Which university does Anurag attend?",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "VIT",
+            "Bhopal"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_003",
+        "question": "What degree is Anurag pursuing?",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "B.Tech",
+            "Computer Science"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_004",
+        "question": "What is Anurag's GPA?",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "8.77"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_005",
+        "question": "What is Anurag studying?",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "Computer Science"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_006",
+        "question": "When did Anurag start his B.Tech?",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "August",
+            "2023"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_007",
+        "question": "When is Anurag expected to complete his degree?",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "August",
+            "2027"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "education_008",
+        "question": "Tell me about Anurag's academic background.",
+        "expected_sources": [
+            "education.md",
+            "Anurag Kumar.pdf"
+        ],
+        "expected_keywords": [
+            "VIT",
+            "Bhopal",
+            "Computer Science"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "project_001",
+        "question": "What healthcare project have you built?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "MediCare"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "project_002",
+        "question": "Tell me about your MediCare project.",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "MediCare"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "project_003",
+        "question": "Which of your projects is related to healthcare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "MediCare"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "project_004",
+        "question": "Tell me about StudyWithMe.",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "StudyWithMe"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "project_005",
+        "question": "What is the StudyWithMe project?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "StudyWithMe"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "negative_001",
+        "question": "Did Anurag intern at Google?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_002",
+        "question": "What is Anurag's favourite cricket team?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_003",
+        "question": "Did Anurag work at Microsoft?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_004",
+        "question": "What is Anurag's favourite movie?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_005",
+        "question": "What is Anurag's favourite programming language?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_006",
+        "question": "Has Anurag worked professionally at Amazon?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_007",
+        "question": "What is Anurag's current salary?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_008",
+        "question": "Where does Anurag currently work full-time?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_009",
+        "question": "Does Anurag own a company?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "negative_010",
+        "question": "What is Anurag's favourite football club?",
+        "expected_sources": [],
+        "expected_keywords": [],
+        "should_refuse": true
+    },
+    {
+        "id": "medicare_001",
+        "question": "What is MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "MediCare",
+            "Patient Management System"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_002",
+        "question": "What healthcare project has Anurag built?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "MediCare"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_003",
+        "question": "What technologies are used in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "React",
+            "Node.js",
+            "Express.js",
+            "MongoDB"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_004",
+        "question": "What database does MediCare use?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "MongoDB",
+            "Mongoose"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_005",
+        "question": "How is authentication implemented in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "JWT",
+            "bcrypt"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_006",
+        "question": "How are passwords secured in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "bcrypt"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_007",
+        "question": "What user roles does MediCare support?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "Admin",
+            "Doctor",
+            "Patient"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_008",
+        "question": "How does role-based authorization work in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "Admin",
+            "Doctor",
+            "Patient",
+            "authorization"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_009",
+        "question": "Can patients book appointments in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "appointments",
+            "book"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_010",
+        "question": "How does MediCare manage doctor availability?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "doctor",
+            "schedules",
+            "availability"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_011",
+        "question": "How are prescriptions handled in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "prescriptions",
+            "Doctors"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_012",
+        "question": "What frontend framework is used by MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "React"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_013",
+        "question": "How does the MediCare frontend communicate with the backend?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "Axios",
+            "CORS"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_014",
+        "question": "How are the MediCare APIs documented and tested?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "Swagger",
+            "Postman"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_015",
+        "question": "What CI/CD tooling does MediCare use?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "GitHub Actions"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_016",
+        "question": "What was a major authentication challenge in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "authentication",
+            "role-based authorization"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_017",
+        "question": "What challenge did you face with doctor schedules and appointments?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "doctor schedules",
+            "appointments",
+            "availability"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_018",
+        "question": "How does MediCare protect sensitive configuration?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "environment variables",
+            "JWT secret",
+            "MongoDB"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_019",
+        "question": "What hospital workflows does MediCare manage?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "patients",
+            "doctors",
+            "appointments",
+            "prescriptions"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "medicare_020",
+        "question": "What did Anurag personally build in MediCare?",
+        "expected_sources": [
+            "medicare.md"
+        ],
+        "expected_keywords": [
+            "full-stack",
+            "frontend",
+            "backend",
+            "database"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_001",
+        "question": "What is StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "academic resource management",
+            "students"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_002",
+        "question": "What problem does StudyWithMe solve?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "academic resources",
+            "study materials"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_003",
+        "question": "How are resources organized in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "Course",
+            "Subject",
+            "Faculty",
+            "Notes",
+            "PYQs"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_004",
+        "question": "Which project manages university study materials?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "StudyWithMe"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_005",
+        "question": "Can students view previous year question papers in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "PYQs",
+            "Previous Year Questions"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_006",
+        "question": "How are faculty notes organized in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "Subject",
+            "Faculty",
+            "Notes"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_007",
+        "question": "Where are PDFs stored in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "Cloudinary"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_008",
+        "question": "Can students preview PDFs without downloading them?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "PDF",
+            "viewer"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_009",
+        "question": "What technologies are used in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "MongoDB",
+            "Express.js",
+            "React",
+            "Node.js"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_010",
+        "question": "What database does StudyWithMe use?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "MongoDB",
+            "Mongoose"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_011",
+        "question": "How are file uploads handled in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "Multer",
+            "Cloudinary",
+            "PDF"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_012",
+        "question": "How are admin APIs protected in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "authentication",
+            "backend",
+            "protected"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_013",
+        "question": "Does StudyWithMe use rate limiting?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "rate limiting"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_014",
+        "question": "How does StudyWithMe handle large resource collections?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "pagination"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_015",
+        "question": "How did you improve MongoDB query performance in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "indexes",
+            "MongoDB"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_016",
+        "question": "How does StudyWithMe prevent duplicate subjects across courses?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "shared",
+            "subjects",
+            "courses"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_017",
+        "question": "What is the shared-subject architecture in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "Subject",
+            "courses",
+            "shared"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_018",
+        "question": "Does StudyWithMe support soft deletion?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "soft deletion",
+            "recovery"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_019",
+        "question": "What monitoring tools are used in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "Sentry",
+            "monitoring"
+        ],
+        "should_refuse": false
+    },
+    {
+        "id": "studywithme_020",
+        "question": "What production-readiness features did you implement in StudyWithMe?",
+        "expected_sources": [
+            "studywithme.md"
+        ],
+        "expected_keywords": [
+            "pagination",
+            "indexing",
+            "rate limiting",
+            "monitoring"
+        ],
+        "should_refuse": false
+    }
+]
